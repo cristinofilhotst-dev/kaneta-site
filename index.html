@@ -128,7 +128,7 @@ img{display:block;max-width:100%}
 <div>
 <span class="pre"><i aria-hidden="true"></i>Pré-lançamento</span>
 <h1>A rede<br>profissional<br>do <span class="l">futebol.</span></h1>
-<p class="what">A Kaneta junta num lugar só o currículo do jogador, o vídeo do jogo e dados com origem clara, pra que clubes e agentes verificados encontrem talento.</p>
+<p class="what">A Kaneta junta num lugar só o currículo do jogador, o vídeo do jogo e dados com origem clara, pra que clubes e agentes verificados encontrem talento. Da base ao profissional, com ou sem contrato.</p>
 <p class="manif">Nenhum talento deveria ficar fora do futebol profissional simplesmente por não ter sido visto.</p>
 <div class="who"><a class="btn lime" href="#lista" data-p="Atleta">Sou atleta</a><a class="btn ghost" href="#lista" data-p="Clube">Sou clube</a><a class="btn ghost" href="#lista" data-p="Agente">Sou agente</a></div>
 </div>
@@ -149,6 +149,36 @@ img{display:block;max-width:100%}
 <div class="fchip"><span class="dot"></span>Dado verificado em evento</div>
 </div>
 </div>
+</section>
+
+<!-- 01b PRA TODO JOGADOR -->
+<style>
+.who .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px}
+.who .top .lead{max-width:440px}
+.who .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+@media(max-width:1000px){.who .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.who .grid{grid-template-columns:minmax(0,1fr)}}
+.who .cd{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px 22px;display:flex;flex-direction:column;gap:10px}
+.who .cd.hl{border-color:var(--lime);background:linear-gradient(180deg,rgba(200,242,90,.08),var(--panel) 60%)}
+.who .tg{font:700 12px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.who .cd.hl .tg{color:#07090A;background:var(--lime);align-self:flex-start;padding:4px 9px;border-radius:999px}
+.who h3{font:900 italic 34px/0.95 "Barlow Condensed";text-transform:uppercase;margin:0}
+.who p{color:var(--muted);font-size:15.5px;line-height:1.5;margin:0}
+.who .line{margin-top:28px;font-size:17px;color:#DDE3E0}
+.who .line b{color:var(--lime)}
+</style>
+<section id="pra-quem" class="wrap sec who">
+<div class="top reveal">
+<h2 class="h2">Pra todo<br><span class="l">jogador.</span></h2>
+<p class="lead">Não é só pra base. A Kaneta é pra quem joga e precisa ser visto: da escolinha ao profissional, com ou sem contrato.</p>
+</div>
+<div class="grid reveal">
+<div class="cd"><span class="tg">Base</span><h3>Da escolinha ao sub-20</h3><p>Monta o currículo cedo e chega na peneira já conhecido. Menor de 18 entra com o responsável.</p></div>
+<div class="cd"><span class="tg">Profissional</span><h3>Em atividade</h3><p>Mostra teu jogo a temporada inteira e fica no radar pra próxima janela, sem depender só de indicação.</p></div>
+<div class="cd hl"><span class="tg">Sem contrato</span><h3>Livre no mercado</h3><p>Acabou o estadual ou a Série D? Teu currículo segue trabalhando e os clubes te acham enquanto tu busca o próximo contrato.</p></div>
+<div class="cd"><span class="tg">Séries menores</span><h3>Nordeste, Norte e interior</h3><p>Onde o olheiro quase não chega. Na Kaneta, quem joga Série C, D e estadual aparece pra quem contrata.</p></div>
+</div>
+<p class="line reveal">Tem muito jogador bom parado esperando ligação. <b>A Kaneta faz ele ser encontrado.</b></p>
 </section>
 
 <!-- 02 DO JOGO À VITRINE -->
@@ -307,7 +337,7 @@ img{display:block;max-width:100%}
 <div style="text-align:center"><div style="width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center">♥</div>2,1 mil</div>
 <div style="text-align:center"><div style="width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center">↗</div>Enviar</div>
 </div>
-<div class="low" style="bottom:70px"><div class="lt" style="animation:none"><div class="n"><div><b>Lucas Andrade</b><small>LD · 21 · Belém, PA</small></div></div><div class="s"><div><b>78</b><small>ÍNDICE</small></div></div></div></div>
+<div class="low" style="bottom:70px"><div class="lt" style="animation:none"><div class="n"><div><b>Lucas Andrade</b><small>LD · 27 · Belém, PA</small></div></div><div class="s"><div><b>78</b><small>ÍNDICE</small></div></div></div></div>
 <div style="position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;justify-content:space-around;padding:12px 8px 16px;background:rgba(7,9,10,.85);font:600 10px Inter;color:var(--muted)"><span style="color:var(--lime)">Feed</span><span>Explorar</span><span>Índice</span><span>Perfil</span></div>
 </div>
 <!-- 1 curriculo -->
@@ -325,16 +355,18 @@ img{display:block;max-width:100%}
 <div class="mut">Em alta esta semana</div>
 <div class="card" style="padding:0;overflow:hidden;position:relative;height:120px"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,10,.9) 40%,rgba(7,9,10,.2)),url(img/estadio-sm.jpg) center 70%/cover"></div><div class="av" style="position:absolute;right:12px;top:16px;width:84px;height:84px;background-image:url(img/a-duda.jpg);border:2px solid var(--lime)"></div><div style="position:absolute;left:12px;top:18px"><b style="font-size:15px">Duda Lima</b><div class="mut">Atacante · Recife, PE</div><span class="ix" style="display:inline-block;margin-top:10px">81</span></div></div>
 <div class="mut">Novos perfis</div>
-<div class="card rowx" style="padding:10px"><div class="av" style="width:42px;height:42px;border-radius:12px;background-image:url(img/a-lucas.jpg)"></div><div><b style="font-size:13.5px">Lucas Andrade</b><div class="mut">LD · 21 · Belém, PA</div></div><span class="ix">78</span></div><div class="card rowx" style="padding:10px"><div class="av" style="width:42px;height:42px;border-radius:12px;background-image:url(img/a-rafael.jpg)"></div><div><b style="font-size:13.5px">Rafael Costa</b><div class="mut">ATA · 19 · Salvador, BA</div></div><span class="ix">76</span></div><div class="card rowx" style="padding:10px"><div class="av" style="width:42px;height:42px;border-radius:12px;background-image:url(img/a-caio.jpg)"></div><div><b style="font-size:13.5px">Caio Pereira</b><div class="mut">MEI · 20 · Recife, PE</div></div><span class="ix">75</span></div>
+<div class="card rowx" style="padding:10px"><div class="av" style="width:42px;height:42px;border-radius:12px;background-image:url(img/a-lucas.jpg)"></div><div><b style="font-size:13.5px">Lucas Andrade</b><div class="mut">LD · 27 · Belém, PA</div></div><span class="ix">78</span></div><div class="card rowx" style="padding:10px"><div class="av" style="width:42px;height:42px;border-radius:12px;background-image:url(img/a-rafael.jpg)"></div><div><b style="font-size:13.5px">Rafael Costa</b><div class="mut">ATA · 19 · Salvador, BA</div></div><span class="ix">76</span></div><div class="card rowx" style="padding:10px"><div class="av" style="width:42px;height:42px;border-radius:12px;background-image:url(img/a-caio.jpg)"></div><div><b style="font-size:13.5px">Caio Pereira</b><div class="mut">MEI · 20 · Recife, PE</div></div><span class="ix">75</span></div>
 </div>
 <!-- 3 filtros -->
 <div class="sv">
 <h4>Filtros</h4>
 <div class="mut">Posição</div>
 <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">GOL</span><span class="chip">ZAG</span><span class="chip on">LD</span><span class="chip">LE</span><span class="chip">VOL</span><span class="chip">MEI</span><span class="chip on">ATA</span></div>
-<div class="mut">Idade: 18 a 21 anos</div>
-<div style="position:relative;height:6px;border-radius:3px;background:#222927"><div style="position:absolute;left:20%;right:45%;top:0;bottom:0;background:var(--lime);border-radius:3px"></div><i style="position:absolute;left:20%;top:-6px;width:18px;height:18px;border-radius:50%;background:#fff;transform:translateX(-50%)"></i><i style="position:absolute;right:45%;top:-6px;width:18px;height:18px;border-radius:50%;background:#fff;transform:translateX(50%)"></i></div>
-<div class="mut" style="margin-top:6px">Região</div>
+<div class="mut">Idade: 18 a 30 anos</div>
+<div style="position:relative;height:6px;border-radius:3px;background:#222927"><div style="position:absolute;left:20%;right:20%;top:0;bottom:0;background:var(--lime);border-radius:3px"></div><i style="position:absolute;left:20%;top:-6px;width:18px;height:18px;border-radius:50%;background:#fff;transform:translateX(-50%)"></i><i style="position:absolute;right:20%;top:-6px;width:18px;height:18px;border-radius:50%;background:#fff;transform:translateX(50%)"></i></div>
+<div class="mut" style="margin-top:6px">Situação</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Base</span><span class="chip">Profissional</span><span class="chip on">Sem contrato</span></div>
+<div class="mut">Região</div>
 <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip on">Nordeste</span><span class="chip">Norte</span><span class="chip">Sudeste</span></div>
 <div class="card rowx" style="margin-top:4px"><span>Só dados verificados</span><span style="margin-left:auto;width:40px;height:24px;border-radius:12px;background:var(--lime);position:relative"><i style="position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#07090A"></i></span></div>
 <div class="btnm" style="margin-top:auto">Ver 128 atletas</div>
@@ -392,7 +424,7 @@ img{display:block;max-width:100%}
 <h2 class="h2">Menos viagem.<br><span class="c">Mais acerto.</span></h2>
 <ul class="bens">
 <li><b>Peneira pela Kaneta</b><span>Publica a peneira no app e recebe inscritos que já chegam com pitch e currículo.</span></li>
-<li><b>Triagem rápida</b><span>Um pitch por atleta, com filtro de posição e idade. Salva ou pula num toque.</span></li>
+<li><b>Triagem rápida</b><span>Um pitch por atleta, com filtro de posição, idade e situação: base, profissional ou sem contrato. Salva ou pula num toque.</span></li>
 <li><b>Dados confirmados</b><span>Cada número mostra de onde veio: medido em peneira, visto em vídeo ou declarado pelo atleta.</span></li>
 <li><b>Listas e contato</b><span>Organiza os atletas em listas e pede contato dentro da Kaneta. Os dados abrem quando o atleta aceita.</span></li>
 <li><b>Evolução do jogador</b><span>Acompanha o Índice e os números do atleta ao longo do tempo.</span></li>
@@ -403,10 +435,10 @@ img{display:block;max-width:100%}
 <div class="board reveal" aria-label="Exemplo do painel do clube">
 <div class="glass pen"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:14px">Peneira parceira · Sub-20</b><span class="chip">Sáb · 8h</span></div><div class="bar"><i></i></div><div style="display:flex;justify-content:space-between" class="mut"><span>38 inscritos com pitch</span><span>60 vagas</span></div></div>
 <div class="glass">
-<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b style="font-size:14px">Lista · Laterais sub-21</b><span class="chip on">3 atletas</span></div>
-<div class="r"><div class="av" style="background-image:url(img/a-lucas.jpg)"></div><div><b>Lucas Andrade</b><small>LD · 21 · Belém, PA</small></div><span class="ix">78</span></div>
-<div class="r"><div class="av" style="background-image:url(img/a-rafael.jpg)"></div><div><b>Rafael Costa</b><small>LD · 19 · Salvador, BA</small></div><span class="ix">76</span></div>
-<div class="r"><div class="av" style="background-image:url(img/a-caio.jpg)"></div><div><b>Caio Pereira</b><small>LE · 20 · Recife, PE</small></div><span class="ix">75</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b style="font-size:14px">Lista · Laterais disponíveis</b><span class="chip on">3 atletas</span></div>
+<div class="r"><div class="av" style="background-image:url(img/a-lucas.jpg)"></div><div><b>Lucas Andrade</b><small>LD · 27 · Belém, PA · sem contrato</small></div><span class="ix">78</span></div>
+<div class="r"><div class="av" style="background-image:url(img/a-rafael.jpg)"></div><div><b>Rafael Costa</b><small>LD · 19 · Salvador, BA · base</small></div><span class="ix">76</span></div>
+<div class="r"><div class="av" style="background-image:url(img/a-caio.jpg)"></div><div><b>Caio Pereira</b><small>LE · 23 · Recife, PE · Série D</small></div><span class="ix">75</span></div>
 </div>
 <div class="glass">
 <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:14px">Evolução · Lucas Andrade</b><span style="color:var(--lime);font:700 13px Inter">+9 em 6 meses</span></div>
@@ -535,7 +567,9 @@ input:focus,select:focus{border-color:var(--lime);outline:none}
 <div class="athf"><div class="two">
 <label for="pos">Posição<select id="pos"><option value="">Escolha</option><option>Goleiro</option><option>Zagueiro</option><option>Lateral direito</option><option>Lateral esquerdo</option><option>Volante</option><option>Meia</option><option>Ponta</option><option>Atacante</option></select></label>
 <label for="idade"><span id="idadeL">Idade</span><input id="idade" inputmode="numeric" maxlength="2" placeholder="Ex.: 19"></label>
-</div></div>
+</div>
+<label for="sit">Situação hoje<select id="sit"><option value="">Escolha</option><option>Categoria de base</option><option>Profissional com contrato</option><option>Sem contrato</option><option>Amador ou várzea</option></select></label>
+</div>
 <label class="orgf" for="orgn"><span id="orgL">Clube</span><input id="orgn" placeholder="Nome do clube"></label>
 <label for="cid">Cidade e estado<input id="cid" placeholder="Ex.: Recife, PE"></label>
 <p class="note" id="minor">Menor de 18: o cadastro é feito com o responsável. Na mensagem já vai o pedido pra ele falar com a gente.</p>
@@ -667,11 +701,11 @@ function setPerfil(v){
  update();
 }
 function update(){
- const n=nome.value.trim(),a=idade.value.replace(/\D/g,''),c=cid.value.trim(),o=orgn.value.trim(),p=pos.value;
+ const n=nome.value.trim(),a=idade.value.replace(/\D/g,''),c=cid.value.trim(),o=orgn.value.trim(),p=pos.value,st=sit.value;
  const isMinor=perfil==='Atleta'&&a!==''&&+a<18;
  minor.classList.toggle('on',isMinor);
  let msg='Olá! Quero entrar na lista de fundadores da Kaneta.\nSou '+perfil.toLowerCase()+(n?': '+n:'')+'.';
- if(perfil==='Atleta'||perfil==='Responsável'){if(p)msg+='\nPosição: '+p;if(a)msg+='\n'+(perfil==='Responsável'?'Idade do atleta: ':'Idade: ')+a;}
+ if(perfil==='Atleta'||perfil==='Responsável'){if(p)msg+='\nPosição: '+p;if(a)msg+='\n'+(perfil==='Responsável'?'Idade do atleta: ':'Idade: ')+a;if(st)msg+='\nSituação: '+st;}
  else if(o)msg+='\n'+(perfil==='Clube'?'Clube: ':'Agência: ')+o;
  if(perfil==='Clube')msg+='\nQuero saber da oferta Clube Fundador (peneira parceira).';
  if(c)msg+='\nCidade: '+c;
@@ -682,7 +716,7 @@ function update(){
 document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>setPerfil(b.dataset.v)));
 document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>setPerfil(a.dataset.p)));
 [nome,idade,cid,orgn].forEach(i=>i.addEventListener('input',update));
-pos.addEventListener('change',update);
+pos.addEventListener('change',update);sit.addEventListener('change',update);
 f.addEventListener('submit',e=>e.preventDefault());
 go.addEventListener('click',()=>{if(go.getAttribute('aria-disabled')!=='true')setTimeout(()=>box.classList.add('sent'),300)});
 $('again').addEventListener('click',()=>{box.classList.remove('sent');f.reset();setPerfil('Atleta');nome.focus()});
